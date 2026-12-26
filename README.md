@@ -8,6 +8,7 @@ O Medium e o [Caderno do portfólio](https://andre.is-a.dev/caderno) são onde o
 
 ### 2026
 
+- [As plataformas venceram.](textos/2026/as-plataformas-venceram.md) — 25 de dezembro de 2026
 - [Com IA, o que ainda me estimula a programar?](textos/2026/com-ia-o-que-ainda-me-estimula-a-programar.md) — 14 de dezembro de 2026 · [Medium](https://medium.com/@andre_amaral/com-ia-o-que-ainda-me-estimula-a-programar-5c72eae3b485)
 - [A empresa nunca lucrou tanto. E eu nunca estive tão enganado sobre estabilidade.](textos/2026/a-empresa-nunca-lucrou-tanto.md) — 14 de dezembro de 2026 · [Medium](https://medium.com/@andre_amaral/a-empresa-nunca-lucrou-tanto-e-eu-nunca-estive-t%C3%A3o-enganado-sobre-estabilidade-77990742c21d)
 ### 2025
